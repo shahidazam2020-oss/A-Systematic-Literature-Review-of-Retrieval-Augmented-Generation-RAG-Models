@@ -289,6 +289,9 @@ Models (LLMs), and Retrieval-Augmented Generation (RAG).
 I welcome opportunities for academic collaboration,
 research discussions, knowledge sharing, and professional networking.
 
+### 🔬 Research Interests
+
+---
 ### 🌐 Professional & Academic Profiles
 
 <div align="center">
